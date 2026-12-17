@@ -62,5 +62,5 @@ Each teammate owns an independent folder and feature branch, coordinated through
 
 ## AI Tools Used
 
-- **Tirion** is the primary builder for AfterHours—used both interactively to architect and scaffold the project and headlessly by the Fixer lane to implement verified code-quality fixes.
->>>>>>> 38727e2 (chore: initial skeleton and shared types)
+- **Tirion** is our primary builder for AfterHours—used both interactively to architect/scaffold the project and headlessly by the Fixer lane to implement verified code-quality fixes.
+- **Gemini / Claude** were used as planning, debugging, and prompt-writing helpers.
